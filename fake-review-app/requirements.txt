@@ -1,0 +1,12 @@
+# Core packages
+numpy
+pandas
+scikit-learn
+python-dotenv
+
+# Visualization packages
+matplotlib
+plotly
+
+# UI packages
+streamlit
